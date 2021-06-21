@@ -58,7 +58,7 @@
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
 
-## `Favorite`
+## `Favorites`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -81,9 +81,3 @@
 | photoId | integer    | not null                |
 | locationId   | integer    | not null                |
 
-## `Favorites`
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| userId  | int    | not null                 |
-| photoId   | int    | not null                |
