@@ -5,9 +5,9 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| firstName    | string    | not null,                 |
-| lastName    | string    | not null,                 |
-| username    | string    | not null,                 |
+| firstName    | string    | not null                 |
+| lastName    | string    | not null                 |
+| username    | string    | not null                 |
 | email       | string    | not null, unique          |
 | hashedPassword | string | not null                  |
 | professionalUser | boolean | not null                  |
@@ -20,9 +20,9 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null         |
-| title   | string    | not null,                 |
+| title   | string    | not null                 |
 | caption  | string    |             |
-| photoURL  | string    | not null,                 |
+| photoURL  | string    | not null                 |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
@@ -31,8 +31,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| userId  | string    | not null,                 |
-| title   | string    | not null,                 |
+| userId  | string    | not null                 |
+| title   | string    | not null                 |
 | description  | string    |                 |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -42,8 +42,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| photoId   | integer    | not null,                 |
-| albumId   | integer    | not null,                 |
+| photoId   | integer    | not null                 |
+| albumId   | integer    | not null                |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
@@ -52,8 +52,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| userId  | int    | not null,                 |
-| photoId   | int    | not null,                 |
+| userId  | int    | not null                 |
+| photoId   | int    | not null                 |
 | comment   | string    |                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -62,8 +62,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| userId  | integer    | not null,                 |
-| photoId   | integer    | not null,                 |
+| userId  | integer    | not null                 |
+| photoId   | integer    | not null                 |
 
 ## `Locations`
 | column name | data type | details                   |
