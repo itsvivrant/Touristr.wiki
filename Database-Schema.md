@@ -73,6 +73,8 @@
 | city   | string    |                  |
 | country   | string    |        not null          |
 | latitude   | float    |       not null           |
+| longitude   | float    |       not null           |
+
 
 ## `PhotoLocations`
 | column name | data type | details                   |
