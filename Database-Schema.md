@@ -22,7 +22,7 @@
 | userId      | integer   | not null         |
 | title   | string    | not null                 |
 | caption  | string    |             |
-| photoURL  | string    | not null                 |
+| imgURL  | string    | not null                 |
 | createdAt  | datetime  | not null                  |
 | updatedAt  | datetime  | not null                  |
 
