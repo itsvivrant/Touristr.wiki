@@ -1,4 +1,3 @@
-Welcome to the MedFlowClinic wiki!
 ## 1. New account creation, login, log out, and guest/demo log in
 * Users sign up, log in, log out. Flag as regular user or professional user
 * Users can use a demo login to try the site
